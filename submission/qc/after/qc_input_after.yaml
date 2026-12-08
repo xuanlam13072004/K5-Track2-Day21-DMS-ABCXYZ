@@ -1,0 +1,24 @@
+# QC AFTER — sau sua, duyet, va kiem tra lai.
+# sample_n va confirmed_errors giu null cho den khi du 6 ZIP va report da xac minh.
+layers:
+  - name: A_state_frames
+    sample_n: null
+    confirmed_errors: null
+    critical_unresolved: 0
+  - name: A_landmark_points
+    sample_n: null
+    confirmed_errors: null
+    critical_unresolved: 0
+  - name: B_events
+    sample_n: null
+    confirmed_errors: null
+    critical_unresolved: 0
+permission_ok: true
+reference_ok: false
+guideline_ok: true
+coverage_ok: false
+review_complete: false
+notes:
+  - "submission/exports/after hien moi co day21-g03-state-g03-c3.zip va day21-g03-landmark-g03-c3.zip."
+  - "Chua du 6 ZIP After cho c1, c2 va c3; khong co report/normalized/after da sinh tu bo ZIP cuoi cung."
+  - "submission/exports/overlap co 2 ZIP c1-r2, nhung agreement va review bat dong chua hoan tat."
